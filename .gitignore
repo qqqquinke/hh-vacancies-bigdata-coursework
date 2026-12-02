@@ -1,0 +1,7 @@
+data/
+.env
+.venv/
+__pycache__/
+.idea/
+.ipynb_checkpoints/
+pgdata/
