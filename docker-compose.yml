@@ -1,4 +1,18 @@
 services:
+  superset:
+    build: ./superset
+    container_name: hh_superset
+    depends_on:
+      - postgres
+    environment:
+      SUPERSET_SECRET_KEY: ${SUPERSET_SECRET_KEY}
+      SUPERSET_DB_PASSWORD: ${SUPERSET_DB_PASSWORD}
+      SUPERSET_CONFIG_PATH: /app/pythonpath/superset_config.py
+    ports:
+      - "8088:8088"
+    volumes:
+      - ./superset/superset_config.py:/app/pythonpath/superset_config.py:ro
+    restart: "no"
   postgres:
     image: postgres:16
     container_name: hh_postgres
