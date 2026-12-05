@@ -1,0 +1,188 @@
+slice_name: "\u041C\u0430\u043B\u044B\u0435 \u0441\u0442\u0440\u0430\u043D\u044B \u0421\
+  \u041D\u0413: \u0441\u0432\u043E\u0434\u043A\u0430"
+description: null
+certified_by: null
+certification_details: null
+viz_type: table
+params:
+  datasource: 14__table
+  viz_type: table
+  slice_id: 32
+  matrixify_enable: false
+  matrixify_mode_columns: disabled
+  matrixify_dimension_selection_mode_columns: members
+  matrixify_dimension_columns:
+    dimension: ''
+    values: []
+  matrixify_topn_value_columns: 10
+  matrixify_all_sort_by_columns: a_to_z
+  matrixify_topn_order_columns: true
+  matrixify_show_column_headers: true
+  matrixify_fit_columns_dynamically: true
+  matrixify_mode_rows: disabled
+  matrixify_dimension_selection_mode_rows: members
+  matrixify_dimension_rows:
+    dimension: ''
+    values: []
+  matrixify_topn_value_rows: 10
+  matrixify_all_sort_by_rows: a_to_z
+  matrixify_topn_order_rows: true
+  matrixify_show_row_labels: true
+  matrixify_row_height: 300
+  matrixify_charts_per_row: 3
+  matrixify_cell_title_template: ''
+  query_mode: aggregate
+  groupby:
+  - place
+  temporal_columns_lookup: {}
+  metrics:
+  - aggregate: null
+    column: null
+    datasourceWarning: false
+    expressionType: SQL
+    hasCustomLabel: true
+    label: "IT-\u0432\u0430\u043A\u0430\u043D\u0441\u0438\u0439"
+    optionName: metric_3k4jvh8z0pn_t5062i1qcw
+    sqlExpression: SUM(vacancies_it_core)
+  - aggregate: null
+    column: null
+    datasourceWarning: false
+    expressionType: SQL
+    hasCustomLabel: true
+    label: "\u041F\u0435\u0440\u0432\u044B\u0439 \u0433\u043E\u0434 \u0441 10+ \u0432\
+      \u0430\u043A\u0430\u043D\u0441\u0438\u044F\u043C\u0438"
+    optionName: metric_ngrqvcrns5_o57e4jv6p9f
+    sqlExpression: MIN(CASE WHEN vacancies_it_core >= 10 THEN published_year END)
+  - aggregate: null
+    column: null
+    datasourceWarning: false
+    expressionType: SQL
+    hasCustomLabel: true
+    label: "\u041F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0439 \u0433\u043E\u0434\
+      \ \u0441 10+ \u0432\u0430\u043A\u0430\u043D\u0441\u0438\u044F\u043C\u0438"
+    optionName: metric_8b54de6lzrl_3u7t20xfs4f
+    sqlExpression: MAX(CASE WHEN vacancies_it_core >= 10 THEN published_year END)
+  - aggregate: null
+    column: null
+    datasourceWarning: false
+    expressionType: SQL
+    hasCustomLabel: true
+    label: "\u0414\u043E\u043B\u044F USD/EUR, %"
+    optionName: metric_b33j7zy2jzm_sp97t5gg50m
+    sqlExpression: 100.0 * SUM(vacancies_usd_eur) / NULLIF(SUM(vacancies_with_salary),
+      0)
+  all_columns: []
+  percent_metrics: []
+  adhoc_filters:
+  - clause: WHERE
+    comparator: "\u041C\u0430\u043B\u044B\u0435 \u0441\u0442\u0440\u0430\u043D\u044B\
+      \ \u0421\u041D\u0413"
+    datasourceWarning: false
+    expressionType: SIMPLE
+    filterOptionName: filter_u76hglstpj_gg7f6r0s5m
+    isExtra: false
+    isNew: false
+    operator: ==
+    operatorId: EQUALS
+    sqlExpression: null
+    subject: group_name
+  order_by_cols: []
+  server_pagination: false
+  row_limit: 10000
+  percent_metric_calculation: row_limit
+  show_totals: false
+  table_timestamp_format: smart_date
+  include_search: false
+  allow_rearrange_columns: false
+  allow_render_html: true
+  column_config:
+    "\u041F\u0435\u0440\u0432\u044B\u0439 \u0433\u043E\u0434 \u0441 10+ \u0432\u0430\u043A\u0430\u043D\u0441\u0438\u044F\u043C\u0438":
+      d3NumberFormat: d
+    "\u041F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0439 \u0433\u043E\u0434 \u0441 10+ \u0432\u0430\u043A\u0430\u043D\u0441\u0438\u044F\u043C\u0438":
+      d3NumberFormat: d
+    "IT-\u0432\u0430\u043A\u0430\u043D\u0441\u0438\u0439":
+      d3NumberFormat: ',d'
+  show_cell_bars: true
+  align_pn: false
+  color_pn: true
+  conditional_formatting: []
+  comparison_type: values
+  extra_form_data: {}
+  dashboards:
+  - 1
+query_context: "{\"datasource\":{\"id\":14,\"type\":\"table\"},\"force\":false,\"\
+  queries\":[{\"filters\":[{\"col\":\"group_name\",\"op\":\"==\",\"val\":\"\u041C\u0430\
+  \u043B\u044B\u0435 \u0441\u0442\u0440\u0430\u043D\u044B \u0421\u041D\u0413\"}],\"\
+  extras\":{\"having\":\"\",\"where\":\"\"},\"applied_time_extras\":{},\"columns\"\
+  :[\"place\"],\"metrics\":[{\"aggregate\":null,\"column\":null,\"datasourceWarning\"\
+  :false,\"expressionType\":\"SQL\",\"hasCustomLabel\":true,\"label\":\"IT-\u0432\u0430\
+  \u043A\u0430\u043D\u0441\u0438\u0439\",\"optionName\":\"metric_3k4jvh8z0pn_t5062i1qcw\"\
+  ,\"sqlExpression\":\"SUM(vacancies_it_core)\"},{\"aggregate\":null,\"column\":null,\"\
+  datasourceWarning\":false,\"expressionType\":\"SQL\",\"hasCustomLabel\":true,\"\
+  label\":\"\u041F\u0435\u0440\u0432\u044B\u0439 \u0433\u043E\u0434 \u0441 10+ \u0432\
+  \u0430\u043A\u0430\u043D\u0441\u0438\u044F\u043C\u0438\",\"optionName\":\"metric_ngrqvcrns5_o57e4jv6p9f\"\
+  ,\"sqlExpression\":\"MIN(CASE WHEN vacancies_it_core >= 10 THEN published_year END)\"\
+  },{\"aggregate\":null,\"column\":null,\"datasourceWarning\":false,\"expressionType\"\
+  :\"SQL\",\"hasCustomLabel\":true,\"label\":\"\u041F\u043E\u0441\u043B\u0435\u0434\
+  \u043D\u0438\u0439 \u0433\u043E\u0434 \u0441 10+ \u0432\u0430\u043A\u0430\u043D\u0441\
+  \u0438\u044F\u043C\u0438\",\"optionName\":\"metric_8b54de6lzrl_3u7t20xfs4f\",\"\
+  sqlExpression\":\"MAX(CASE WHEN vacancies_it_core >= 10 THEN published_year END)\"\
+  },{\"aggregate\":null,\"column\":null,\"datasourceWarning\":false,\"expressionType\"\
+  :\"SQL\",\"hasCustomLabel\":true,\"label\":\"\u0414\u043E\u043B\u044F USD/EUR, %\"\
+  ,\"optionName\":\"metric_b33j7zy2jzm_sp97t5gg50m\",\"sqlExpression\":\"100.0 * SUM(vacancies_usd_eur)\
+  \ / NULLIF(SUM(vacancies_with_salary), 0)\"}],\"orderby\":[[{\"aggregate\":null,\"\
+  column\":null,\"datasourceWarning\":false,\"expressionType\":\"SQL\",\"hasCustomLabel\"\
+  :true,\"label\":\"IT-\u0432\u0430\u043A\u0430\u043D\u0441\u0438\u0439\",\"optionName\"\
+  :\"metric_3k4jvh8z0pn_t5062i1qcw\",\"sqlExpression\":\"SUM(vacancies_it_core)\"\
+  },false]],\"annotation_layers\":[],\"row_limit\":10000,\"series_limit\":0,\"group_others_when_limit_reached\"\
+  :false,\"order_desc\":true,\"url_params\":{},\"custom_params\":{},\"custom_form_data\"\
+  :{},\"post_processing\":[],\"time_offsets\":[]}],\"form_data\":{\"datasource\":\"\
+  14__table\",\"viz_type\":\"table\",\"slice_id\":32,\"matrixify_enable\":false,\"\
+  matrixify_mode_columns\":\"disabled\",\"matrixify_dimension_selection_mode_columns\"\
+  :\"members\",\"matrixify_dimension_columns\":{\"dimension\":\"\",\"values\":[]},\"\
+  matrixify_topn_value_columns\":10,\"matrixify_all_sort_by_columns\":\"a_to_z\",\"\
+  matrixify_topn_order_columns\":true,\"matrixify_show_column_headers\":true,\"matrixify_fit_columns_dynamically\"\
+  :true,\"matrixify_mode_rows\":\"disabled\",\"matrixify_dimension_selection_mode_rows\"\
+  :\"members\",\"matrixify_dimension_rows\":{\"dimension\":\"\",\"values\":[]},\"\
+  matrixify_topn_value_rows\":10,\"matrixify_all_sort_by_rows\":\"a_to_z\",\"matrixify_topn_order_rows\"\
+  :true,\"matrixify_show_row_labels\":true,\"matrixify_row_height\":300,\"matrixify_charts_per_row\"\
+  :3,\"matrixify_cell_title_template\":\"\",\"query_mode\":\"aggregate\",\"groupby\"\
+  :[\"place\"],\"temporal_columns_lookup\":{},\"metrics\":[{\"aggregate\":null,\"\
+  column\":null,\"datasourceWarning\":false,\"expressionType\":\"SQL\",\"hasCustomLabel\"\
+  :true,\"label\":\"IT-\u0432\u0430\u043A\u0430\u043D\u0441\u0438\u0439\",\"optionName\"\
+  :\"metric_3k4jvh8z0pn_t5062i1qcw\",\"sqlExpression\":\"SUM(vacancies_it_core)\"\
+  },{\"aggregate\":null,\"column\":null,\"datasourceWarning\":false,\"expressionType\"\
+  :\"SQL\",\"hasCustomLabel\":true,\"label\":\"\u041F\u0435\u0440\u0432\u044B\u0439\
+  \ \u0433\u043E\u0434 \u0441 10+ \u0432\u0430\u043A\u0430\u043D\u0441\u0438\u044F\
+  \u043C\u0438\",\"optionName\":\"metric_ngrqvcrns5_o57e4jv6p9f\",\"sqlExpression\"\
+  :\"MIN(CASE WHEN vacancies_it_core >= 10 THEN published_year END)\"},{\"aggregate\"\
+  :null,\"column\":null,\"datasourceWarning\":false,\"expressionType\":\"SQL\",\"\
+  hasCustomLabel\":true,\"label\":\"\u041F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\
+  \u0439 \u0433\u043E\u0434 \u0441 10+ \u0432\u0430\u043A\u0430\u043D\u0441\u0438\u044F\
+  \u043C\u0438\",\"optionName\":\"metric_8b54de6lzrl_3u7t20xfs4f\",\"sqlExpression\"\
+  :\"MAX(CASE WHEN vacancies_it_core >= 10 THEN published_year END)\"},{\"aggregate\"\
+  :null,\"column\":null,\"datasourceWarning\":false,\"expressionType\":\"SQL\",\"\
+  hasCustomLabel\":true,\"label\":\"\u0414\u043E\u043B\u044F USD/EUR, %\",\"optionName\"\
+  :\"metric_b33j7zy2jzm_sp97t5gg50m\",\"sqlExpression\":\"100.0 * SUM(vacancies_usd_eur)\
+  \ / NULLIF(SUM(vacancies_with_salary), 0)\"}],\"all_columns\":[],\"percent_metrics\"\
+  :[],\"adhoc_filters\":[{\"clause\":\"WHERE\",\"comparator\":\"\u041C\u0430\u043B\
+  \u044B\u0435 \u0441\u0442\u0440\u0430\u043D\u044B \u0421\u041D\u0413\",\"datasourceWarning\"\
+  :false,\"expressionType\":\"SIMPLE\",\"filterOptionName\":\"filter_u76hglstpj_gg7f6r0s5m\"\
+  ,\"isExtra\":false,\"isNew\":false,\"operator\":\"==\",\"operatorId\":\"EQUALS\"\
+  ,\"sqlExpression\":null,\"subject\":\"group_name\"}],\"order_by_cols\":[],\"server_pagination\"\
+  :false,\"row_limit\":10000,\"percent_metric_calculation\":\"row_limit\",\"show_totals\"\
+  :false,\"table_timestamp_format\":\"smart_date\",\"include_search\":false,\"allow_rearrange_columns\"\
+  :false,\"allow_render_html\":true,\"column_config\":{\"\u041F\u0435\u0440\u0432\u044B\
+  \u0439 \u0433\u043E\u0434 \u0441 10+ \u0432\u0430\u043A\u0430\u043D\u0441\u0438\u044F\
+  \u043C\u0438\":{\"d3NumberFormat\":\"d\"},\"\u041F\u043E\u0441\u043B\u0435\u0434\
+  \u043D\u0438\u0439 \u0433\u043E\u0434 \u0441 10+ \u0432\u0430\u043A\u0430\u043D\u0441\
+  \u0438\u044F\u043C\u0438\":{\"d3NumberFormat\":\"d\"},\"IT-\u0432\u0430\u043A\u0430\
+  \u043D\u0441\u0438\u0439\":{\"d3NumberFormat\":\",d\"}},\"show_cell_bars\":true,\"\
+  align_pn\":false,\"color_pn\":true,\"conditional_formatting\":[],\"comparison_type\"\
+  :\"values\",\"extra_form_data\":{},\"dashboards\":[1],\"force\":false,\"result_format\"\
+  :\"json\",\"result_type\":\"full\"},\"result_format\":\"json\",\"result_type\":\"\
+  full\"}"
+cache_timeout: null
+uuid: d4429de2-6102-4fb9-a3d8-34e78b8ee15a
+version: 1.0.0
+dataset_uuid: a06a8e71-1601-45c7-8d21-1c3b13975646

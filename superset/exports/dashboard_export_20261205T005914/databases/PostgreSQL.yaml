@@ -1,0 +1,15 @@
+database_name: PostgreSQL
+sqlalchemy_uri: postgresql+psycopg2://hh_user:XXXXXXXXXX@postgres:5432/hh_vacancies
+cache_timeout: null
+expose_in_sqllab: true
+allow_run_async: false
+allow_ctas: false
+allow_cvas: false
+allow_dml: false
+allow_file_upload: false
+extra:
+  allows_virtual_table_explore: true
+impersonate_user: false
+configuration_method: dynamic_form
+uuid: c65f5870-5a5d-4866-aeaa-91cfb0978fd6
+version: 1.0.0
